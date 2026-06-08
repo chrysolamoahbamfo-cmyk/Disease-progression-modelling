@@ -1,0 +1,15 @@
+# Data files — never push patient data
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Environment
+.env
+*.pyc
+
+# VS Code
+.vscode/
